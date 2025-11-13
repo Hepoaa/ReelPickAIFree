@@ -1,0 +1,5 @@
+{
+  "name": "CineFindAi",
+  "description": "An intelligent movie recommendation app that uses a conversational AI to find films based on natural language queries, styled with a cinematic dark theme.",
+  "requestFramePermissions": []
+}
